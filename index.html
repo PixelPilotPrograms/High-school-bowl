@@ -2,29 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#0a1638" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="description" content="High school football career: pick a school, play your senior season, earn college offers." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Retro Bowl with high school teams." />
     <link rel="icon" type="image/png" href="rb/html5game/splash.png" />
-    <link rel="preload" href="assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin />
     <title>High School Bowl</title>
-    <link rel="stylesheet" href="styles.css?v=8" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        height: 100dvh;
+        background: #000;
+        overflow: hidden;
+      }
+      iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      .fallback {
+        color: #ccc;
+        font: 16px/1.5 system-ui, sans-serif;
+        padding: 2rem;
+      }
+    </style>
   </head>
   <body>
-    <div id="frame">
-      <div id="stage">
-        <main id="app" class="app">
-          <p class="loading">LOADING…</p>
-        </main>
-      </div>
-    </div>
-    <p id="rotate" class="rotate">Rotate your device for a bigger view</p>
-    <script type="module" src="app.js?v=8"></script>
+    <iframe
+      src="rb/index.html"
+      title="Retro Bowl"
+      allow="autoplay; fullscreen; gamepad"
+      allowfullscreen
+    ></iframe>
+    <noscript>
+      <p class="fallback">This game needs JavaScript turned on to run.</p>
+    </noscript>
   </body>
 </html>

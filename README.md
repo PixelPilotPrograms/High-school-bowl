@@ -1,6 +1,6 @@
 # High School Bowl
 
-A high school football career game. Pick a state, a classification, a region and a school. Play your senior season. Earn college offers and sign.
+Retro Bowl with high school teams. The site opens the full Retro Bowl game, and the league uses the real Alabama Class 6A schools from the AHSAA 2026-2028 alignment.
 
 ## Play it
 Serve the repository root with any static server, then open it in a browser:
@@ -11,27 +11,15 @@ Open `http://localhost:3000/`. Do not open `index.html` from the file system, be
 
 The page also works from a subfolder, so a GitHub Pages project site (`/<repo>/`) serves the same game.
 
-## Look and phones
-- The game uses the arcade pixel look: the Press Start 2P font, blue panels, white borders and a yellow week strip. The font is in `assets/fonts/` with its license.
-- The layout is a fixed 800x450 stage (430x820 in portrait) that scales to fit the screen, the same way the game canvas scales.
-- Landscape is the main view. Portrait works too, with larger buttons and the week strip that scrolls sideways.
-- Buttons are at least 44 pixels high, so they are easy to tap. Pinch zoom and page scroll are off.
+The root `index.html` loads `rb/index.html` in a frame, so the game fills the screen and keeps its own saves.
 
-## The career game
-- `index.html`, `styles.css`, `app.js` — the game. Plain JavaScript, no build step and no dependencies.
-- The home menu has three tabs: Home, Play and Extras. It holds Dynasty (the career), Retro Bowl (the full game in `rb/`), Quick Play (one exhibition game), Saves & Backups (export or import a career file), How to Play and Credits.
-- The Retro Bowl card opens `rb/`. A small `MENU` button at the top left of that page returns to the career game.
-- `assets/fonts/press-start-2p.woff2` — the pixel font, with `OFL.txt`.
-- **New Career** — first name, last name, position, star rating and difficulty.
-- **Starting High School** — state, then classification (1A to 6A, the private classes, or all conferences), then region, then school. Schools come from the loaded state data.
-- **Senior Season** — record, a ten-week schedule, your recruiting table, this week's opponent and your stock.
-- **Week** — eight plays. Choose Run, Short Pass or Deep Pass. The score decides the result, and your yards and touchdowns move your stock from 1 to 5 stars.
-- **Offers** — colleges come from `rb/html5game/Colleges.txt`. Offers appear once your stock reaches 3.0. Each offer shows a tier (walk-on, preferred walk-on or scholarship) and an interest score. You get three visits, and you can commit after week 10.
-- **Recap** — season record, final stats, the offers and your commitment.
+## The career game (not linked)
+The career game with the menu, senior season and college offers is still in the repository, but the home page no longer opens it. Its files are `app.js`, `styles.css` and `assets/fonts/`. To use it again, put its shell back in `index.html` or open it from a page that loads those files.
 
-Progress saves in the browser with `localStorage`. The reset button starts a new career.
-
-Only Alabama has school data. Other states are disabled and say `NO DATA`.
+Notes for that game:
+- A career uses ten weeks, eight plays a week, three visits and a commitment after week 10.
+- College names come from `rb/html5game/Colleges.txt`; school data comes from `high-school/data/`.
+- Only Alabama has school data.
 
 ## The classic Retro Bowl build
 `rb/` keeps the compiled Retro Bowl HTML5 build. Its league table uses Class 6A, because `rb/html5game/Teams.txt` holds 32 teams and 6A has exactly 32 schools:
