@@ -425,8 +425,8 @@ function renderCareer() {
       </div>
     </section>
 
-    <div class="row" style="margin-top:18px">
-      <button class="icon-btn" data-action="reset-career">↺</button>
+    <div class="row career-actions">
+      <button class="icon-btn" data-action="reset-career">NEW</button>
       <button class="primary" data-action="random-character">Random Character</button>
       <button class="primary" data-action="continue" ${career.school ? "" : "disabled"}>Continue</button>
     </div>
@@ -448,7 +448,7 @@ function renderState() {
   return `
     <h2>Starting High School</h2>
     <p class="eyebrow">Select State</p>
-    <div class="grid cols-4">
+    <div class="grid cols-4 grid-fill">
       ${slice
         .map((state) => {
           const loaded = state.status === "loaded";
@@ -459,13 +459,13 @@ function renderState() {
         .join("")}
     </div>
     <div class="row" style="margin-top:16px">
-      <button class="icon-btn" data-action="screen" data-value="career">←</button>
+      <button class="icon-btn" data-action="screen" data-value="career">&lt;</button>
       <div class="row" style="gap:8px">
-        <button class="value-btn" data-action="state-page" data-value="${page - 1}" ${page === 0 ? "disabled" : ""}>‹</button>
+        <button class="icon-btn" data-action="state-page" data-value="${page - 1}" ${page === 0 ? "disabled" : ""}>&lt;</button>
         <span class="badge">${page + 1} / ${pages}</span>
-        <button class="value-btn" data-action="state-page" data-value="${page + 1}" ${
+        <button class="icon-btn" data-action="state-page" data-value="${page + 1}" ${
           page >= pages - 1 ? "disabled" : ""
-        }>›</button>
+        }>&gt;</button>
       </div>
       <span class="badge">${data.states.filter((state) => state.status === "loaded").length} state(s) with data</span>
     </div>
@@ -477,7 +477,7 @@ function renderClass() {
   return `
     <h2>Starting High School</h2>
     <p class="eyebrow">Select Classification / League</p>
-    <div class="grid cols-4">
+    <div class="grid cols-4 grid-fill">
       ${options
         .map(
           (option) =>
@@ -486,7 +486,7 @@ function renderClass() {
         .join("")}
     </div>
     <div class="row" style="margin-top:16px">
-      <button class="icon-btn" data-action="screen" data-value="state">←</button>
+      <button class="icon-btn" data-action="screen" data-value="state">&lt;</button>
       <span class="badge">${escapeHtml(data.states.find((s) => s.abbreviation === ui.stateCode)?.name ?? "")}</span>
       <span></span>
     </div>
@@ -498,7 +498,7 @@ function renderRegion() {
   return `
     <h2>Starting High School</h2>
     <p class="eyebrow">Select Conference / Region</p>
-    <div class="grid cols-4">
+    <div class="grid cols-4 grid-fill">
       ${options
         .map(
           (option) => `<button class="school-btn" data-action="pick-region" data-value="${escapeHtml(
@@ -510,7 +510,7 @@ function renderRegion() {
         .join("")}
     </div>
     <div class="row" style="margin-top:16px">
-      <button class="icon-btn" data-action="screen" data-value="class">←</button>
+      <button class="icon-btn" data-action="screen" data-value="class">&lt;</button>
       <span class="badge">${escapeHtml(ui.classification ?? "")}</span>
       <span></span>
     </div>
@@ -522,7 +522,7 @@ function renderSchool() {
   return `
     <h2>Starting High School</h2>
     <p class="eyebrow">Select School</p>
-    <div class="grid cols-4">
+    <div class="grid cols-4 grid-fill">
       ${schools
         .map((school) => {
           const [primary, alt] = schoolColor(school.id);
@@ -533,7 +533,7 @@ function renderSchool() {
         .join("")}
     </div>
     <div class="row" style="margin-top:16px">
-      <button class="icon-btn" data-action="screen" data-value="region">←</button>
+      <button class="icon-btn" data-action="screen" data-value="region">&lt;</button>
       <span class="badge">${escapeHtml(ui.classification ?? "")} · region ${ui.region ?? ""}</span>
       <span></span>
     </div>
@@ -574,7 +574,7 @@ function renderHub() {
 
     <div class="hub">
       <div class="left">
-        <section class="panel" style="min-height:280px">
+        <section class="panel">
           <div class="panel-title"><span>School · Offer · Interest</span></div>
           ${
             career.offers.length
@@ -624,18 +624,18 @@ function renderHub() {
     </div>
 
     <div class="hub-actions">
-      <button class="icon-btn" data-action="reset-career" title="New career">⚙</button>
-      <button class="icon-btn" data-action="back-to-setup" title="Back">←</button>
+      <button class="icon-btn" data-action="reset-career" title="New career">NEW</button>
+      <button class="icon-btn" data-action="back-to-setup" title="Back">&lt;</button>
       <button data-action="visit" ${career.visitsLeft > 0 && selected ? "" : "disabled"}>Visit</button>
       <button data-action="commit" ${canCommit ? "" : "disabled"}>Commit</button>
       <button data-action="sim" ${career.finished ? "disabled" : ""}>Sim</button>
       ${
         career.finished
-          ? `<button class="primary" data-action="recap">Recap ›</button>`
+          ? `<button class="primary" data-action="recap">Recap &gt;</button>`
           : `<button class="primary" data-action="play" ${playable ? "" : "disabled"}>Play wk ${Math.min(
               career.week,
               SIGN_AFTER,
-            )} ›</button>`
+            )} &gt;</button>`
       }
     </div>
 
@@ -659,13 +659,16 @@ function renderWeek() {
     </div>
     <p class="eyebrow">${escapeHtml(game.opponent.name.replace(/\s+High School$/i, ""))}</p>
 
-    <section class="panel" style="min-height:170px">
+    <section class="panel week-panel">
       <div class="panel-title"><span>Drive</span></div>
       <ul class="list-clean">
         <li>Ball on ${Math.max(0, Math.min(99, week.ballOn))} · down ${week.down} · ${week.toGo} to go</li>
         <li class="muted">Play ${Math.min(week.plays + 1, week.maxPlays)} of ${week.maxPlays}</li>
-        <li class="gold">${week.note ? escapeHtml(week.note) : "Pick a play"}</li>
+        <li class="gold play-note">${week.note ? escapeHtml(week.note) : "Pick a play"}</li>
       </ul>
+      <div class="field-strip" aria-hidden="true">
+        <div class="ball" style="left:${Math.max(3, Math.min(97, week.ballOn))}%"></div>
+      </div>
     </section>
 
     <div class="grid cols-3" style="margin-top:16px">
@@ -894,6 +897,29 @@ function escapeHtml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
 }
+
+/* ---------- stage ---------- */
+
+/* Keep the design on screen at any size, like the game canvas does. */
+function fitStage() {
+  const stage = document.getElementById("stage");
+  if (!stage) return;
+  const viewport = window.visualViewport;
+  const vw = Math.round(viewport?.width ?? window.innerWidth);
+  const vh = Math.round(viewport?.height ?? window.innerHeight);
+  const portrait = vh > vw;
+  const baseW = portrait ? 430 : 800;
+  const baseH = portrait ? 820 : 450;
+  stage.style.width = `${baseW}px`;
+  stage.style.height = `${baseH}px`;
+  stage.style.setProperty("--scale", String(Math.min(vw / baseW, vh / baseH)));
+  document.body.classList.toggle("portrait", portrait);
+}
+
+window.addEventListener("resize", fitStage);
+window.addEventListener("orientationchange", () => window.setTimeout(fitStage, 120));
+window.visualViewport?.addEventListener("resize", fitStage);
+fitStage();
 
 loadData()
   .then(() => {

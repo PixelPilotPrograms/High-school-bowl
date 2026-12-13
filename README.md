@@ -11,8 +11,15 @@ Open `http://localhost:3000/`. Do not open `index.html` from the file system, be
 
 The page also works from a subfolder, so a GitHub Pages project site (`/<repo>/`) serves the same game.
 
+## Look and phones
+- The game uses the arcade pixel look: the Press Start 2P font, blue panels, white borders and a yellow week strip. The font is in `assets/fonts/` with its license.
+- The layout is a fixed 800x450 stage (430x820 in portrait) that scales to fit the screen, the same way the game canvas scales.
+- Landscape is the main view. Portrait works too, with larger buttons and the week strip that scrolls sideways.
+- Buttons are at least 44 pixels high, so they are easy to tap. Pinch zoom and page scroll are off.
+
 ## The career game
 - `index.html`, `styles.css`, `app.js` — the game. Plain JavaScript, no build step and no dependencies.
+- `assets/fonts/press-start-2p.woff2` — the pixel font, with `OFL.txt`.
 - **New Career** — first name, last name, position, star rating and difficulty.
 - **Starting High School** — state, then classification (1A to 6A, the private classes, or all conferences), then region, then school. Schools come from the loaded state data.
 - **Senior Season** — record, a ten-week schedule, your recruiting table, this week's opponent and your stock.
