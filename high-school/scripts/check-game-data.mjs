@@ -1,6 +1,6 @@
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { GAME_TEAM_COLUMNS, buildGameTeams } from "./build-game-teams.mjs";
+import { GAME_TEAM_COLUMNS, GAME_TEAM_LIMIT, buildGameTeams } from "./build-game-teams.mjs";
 import { gameDataDir, readTabFile } from "./lib/data.mjs";
 
 const COLOR = /^\$[0-9a-fA-F]{1,6}$/;
@@ -76,17 +76,22 @@ function checkColleges(problems) {
 }
 
 function checkExport(problems, teamCount) {
-  const { rows, missing } = buildGameTeams();
-  if (rows.length > teamCount) {
-    problems.push(`high-school build: ${rows.length} schools, but the game schedule holds ${teamCount} teams.`);
+  const { rows, report, excluded } = buildGameTeams();
+  if (rows.length !== teamCount) {
+    problems.push(`high-school build: ${rows.length} teams, but the game table holds ${teamCount}.`);
+  }
+  if (rows.length !== GAME_TEAM_LIMIT) {
+    problems.push(`high-school build: ${rows.length} teams, the game needs ${GAME_TEAM_LIMIT}.`);
   }
   for (const row of rows) {
     if (Object.keys(row).length !== GAME_TEAM_COLUMNS.length) {
       problems.push(`high-school build: ${row.name} has ${Object.keys(row).length} fields, expected ${GAME_TEAM_COLUMNS.length}.`);
     }
   }
-  const ready = missing.filter((entry) => entry.fields.length === 0).length;
-  return { count: rows.length, ready, blocked: missing.length - ready };
+  const tlas = rows.map((row) => row.tla);
+  if (new Set(tlas).size !== tlas.length) problems.push("high-school build: three-letter names must be unique.");
+  const unverified = report.filter((entry) => entry.unverified.length > 0).length;
+  return { count: rows.length, unverified, excluded: excluded.length };
 }
 
 export function checkGameData() {
@@ -101,7 +106,7 @@ export function checkGameData() {
   return {
     problems,
     notes,
-    detail: `${teams.count} game teams, ${scheduleRows} schedule rows, ${colleges} colleges; export ${exported.count} teams (${exported.ready} ready, ${exported.blocked} waiting on verified fields)${notes.length ? `, ${notes.length} note(s)` : ""}`,
+    detail: `${teams.count} game teams, ${scheduleRows} schedule rows, ${colleges} colleges; export ${exported.count} teams (${exported.unverified} with placeholder colours or ratings, ${exported.excluded} outside the league)${notes.length ? `, ${notes.length} note(s)` : ""}`,
     exported,
   };
 }

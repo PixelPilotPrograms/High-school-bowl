@@ -40,6 +40,3195 @@
   },
   "regions": [
     {
+      "classification": "1A",
+      "region": 1,
+      "coordinatorSchool": "Leroy High School",
+      "schools": [
+        {
+          "id": "AL-CHOCTAW-COUNTY",
+          "name": "Choctaw County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-FRUITDALE",
+          "name": "Fruitdale High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-LEROY",
+          "name": "Leroy High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-MARENGO",
+          "name": "Marengo High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-MCINTOSH",
+          "name": "McIntosh High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-MILLRY",
+          "name": "Millry High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-SOUTHERN-CHOCTAW",
+          "name": "Southern Choctaw High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        },
+        {
+          "id": "AL-WASHINGTON-COUNTY",
+          "name": "Washington County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 2,
+      "coordinatorSchool": "Brantley High School",
+      "schools": [
+        {
+          "id": "AL-ABBEVILLE",
+          "name": "Abbeville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-BARBOUR-COUNTY",
+          "name": "Barbour County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-BRANTLEY",
+          "name": "Brantley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-ELBA",
+          "name": "Elba High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-FLORALA",
+          "name": "Florala High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-KINSTON",
+          "name": "Kinston High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-PLEASANT-HOME",
+          "name": "Pleasant Home High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        },
+        {
+          "id": "AL-SAMSON",
+          "name": "Samson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 3,
+      "coordinatorSchool": "Keith High School",
+      "schools": [
+        {
+          "id": "AL-BREAKTHROUGH-CHARTER",
+          "name": "Breakthrough Charter School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-FRANCIS-MARION",
+          "name": "Francis Marion School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-J-F-SHIELDS",
+          "name": "J.F. Shields High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-KEITH",
+          "name": "Keith High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-LINDEN",
+          "name": "Linden High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-R-C-HATCH",
+          "name": "R.C. Hatch High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-SWEET-WATER",
+          "name": "Sweet Water High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        },
+        {
+          "id": "AL-UNIVERSITY-CHARTER",
+          "name": "University Charter School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 4,
+      "coordinatorSchool": "Maplesville High School",
+      "schools": [
+        {
+          "id": "AL-BILLINGSLEY",
+          "name": "Billingsley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-CALHOUN",
+          "name": "Calhoun High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-HAYNEVILLE",
+          "name": "Central High School Hayneville",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-GEORGIANA",
+          "name": "Georgiana High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-MAPLESVILLE",
+          "name": "Maplesville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-MCKENZIE",
+          "name": "McKenzie High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-RED-LEVEL",
+          "name": "Red Level School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        },
+        {
+          "id": "AL-VERBENA",
+          "name": "Verbena High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 5,
+      "coordinatorSchool": "Sulligent High School",
+      "schools": [
+        {
+          "id": "AL-BERRY",
+          "name": "Berry High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-BRILLIANT",
+          "name": "Brilliant High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-HUBBERTVILLE",
+          "name": "Hubbertville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-LYNN",
+          "name": "Lynn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-MARION-COUNTY",
+          "name": "Marion County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-PICKENS-COUNTY",
+          "name": "Pickens County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-SOUTH-LAMAR",
+          "name": "South Lamar High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        },
+        {
+          "id": "AL-SULLIGENT",
+          "name": "Sulligent High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 5
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 6,
+      "coordinatorSchool": "Loachapoka High School",
+      "schools": [
+        {
+          "id": "AL-FAYETTEVILLE",
+          "name": "Fayetteville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-LAFAYETTE",
+          "name": "Lafayette High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-LOACHAPOKA",
+          "name": "Loachapoka High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-NOTASULGA",
+          "name": "Notasulga High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-WADLEY",
+          "name": "Wadley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-WINTERBORO",
+          "name": "Winterboro High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        },
+        {
+          "id": "AL-WOODLAND",
+          "name": "Woodland High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 6
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 7,
+      "coordinatorSchool": "Addison High School",
+      "schools": [
+        {
+          "id": "AL-ADDISON",
+          "name": "Addison High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-BELGREEN",
+          "name": "Belgreen High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-CHEROKEE",
+          "name": "Cherokee High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-HACKLEBURG",
+          "name": "Hackleburg High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-MEEK",
+          "name": "Meek High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-PHILLIPS",
+          "name": "Phillips High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-RED-BAY",
+          "name": "Red Bay High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        },
+        {
+          "id": "AL-WATERLOO",
+          "name": "Waterloo High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 7
+        }
+      ]
+    },
+    {
+      "classification": "1A",
+      "region": 8,
+      "coordinatorSchool": "Spring Garden High School",
+      "schools": [
+        {
+          "id": "AL-APPALACHIAN",
+          "name": "Appalachian High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-CEDAR-BLUFF",
+          "name": "Cedar Bluff High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-GAYLESVILLE",
+          "name": "Gaylesville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-RAGLAND",
+          "name": "Ragland High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-SPRING-GARDEN",
+          "name": "Spring Garden High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-VALLEY-HEAD",
+          "name": "Valley Head High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        },
+        {
+          "id": "AL-WOODVILLE",
+          "name": "Woodville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "1A",
+          "region": 8
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 1,
+      "coordinatorSchool": "Clarke County High School",
+      "schools": [
+        {
+          "id": "AL-CHICKASAW",
+          "name": "Chickasaw High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-CLARKE-COUNTY",
+          "name": "Clarke County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-HILLCREST-HIGH-SCHOOL-EVERGREEN",
+          "name": "Hillcrest High School Evergreen",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-J-U-BLACKSHER",
+          "name": "J.U. Blacksher High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-LUVERNE",
+          "name": "Luverne High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-MONROE-COUNTY",
+          "name": "Monroe County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        },
+        {
+          "id": "AL-THOMASVILLE",
+          "name": "Thomasville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 2,
+      "coordinatorSchool": "Goshen High School",
+      "schools": [
+        {
+          "id": "AL-ARITON",
+          "name": "Ariton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-COTTONWOOD",
+          "name": "Cottonwood High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-GENEVA-COUNTY",
+          "name": "Geneva County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-GOSHEN",
+          "name": "Goshen High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-G-W-LONG",
+          "name": "G.W. Long High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-HIGHLAND-HOME",
+          "name": "Highland Home High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-HOUSTON-COUNTY",
+          "name": "Houston County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        },
+        {
+          "id": "AL-ZION-CHAPEL",
+          "name": "Zion Chapel High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 3,
+      "coordinatorSchool": "Isabella High School",
+      "schools": [
+        {
+          "id": "AL-ALICEVILLE",
+          "name": "Aliceville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-DALLAS-COUNTY",
+          "name": "Dallas County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-GREENE-COUNTY",
+          "name": "Greene County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-GREENSBORO",
+          "name": "Greensboro High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-ISABELLA",
+          "name": "Isabella High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-SOUTHSIDE-HIGH-SCHOOL-SELMA",
+          "name": "Southside High School, Selma",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-SUMTER-CENTRAL",
+          "name": "Sumter Central High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        },
+        {
+          "id": "AL-THORSBY",
+          "name": "Thorsby High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 4,
+      "coordinatorSchool": "Lanett High School",
+      "schools": [
+        {
+          "id": "AL-B-B-COMER",
+          "name": "B.B. Comer High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-COOSA",
+          "name": "Central High School, Coosa",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-DADEVILLE",
+          "name": "Dadeville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-HORSESHOE-BEND",
+          "name": "Horseshoe Bend High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-LANETT",
+          "name": "Lanett High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-RANBURNE",
+          "name": "Ranburne High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-RANDOLPH-COUNTY",
+          "name": "Randolph County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        },
+        {
+          "id": "AL-REELTOWN",
+          "name": "Reeltown High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 5,
+      "coordinatorSchool": "Gordo High School",
+      "schools": [
+        {
+          "id": "AL-CARBON-HILL",
+          "name": "Carbon Hill High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-CLEVELAND",
+          "name": "Cleveland High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-COLD-SPRINGS",
+          "name": "Cold Springs High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-GORDO",
+          "name": "Gordo High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-LAMAR-COUNTY",
+          "name": "Lamar County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-LOCUST-FORK",
+          "name": "Locust Fork High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-MIDFIELD",
+          "name": "Midfield High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        },
+        {
+          "id": "AL-SOUTHEASTERN",
+          "name": "Southeastern High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 5
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 6,
+      "coordinatorSchool": "Piedmont High School",
+      "schools": [
+        {
+          "id": "AL-GASTON",
+          "name": "Gaston High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-OHATCHEE",
+          "name": "Ohatchee High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-PIEDMONT",
+          "name": "Piedmont High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-PLEASANT-VALLEY",
+          "name": "Pleasant Valley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-SAKS",
+          "name": "Saks High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-VINCENT-MIDDLE",
+          "name": "Vincent Middle High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-WALTER-WELLBORN",
+          "name": "Walter Wellborn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        },
+        {
+          "id": "AL-WEST-END",
+          "name": "West End High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 6
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 7,
+      "coordinatorSchool": "Winston County High School",
+      "schools": [
+        {
+          "id": "AL-COLBERT-COUNTY",
+          "name": "Colbert County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-FALKVILLE",
+          "name": "Falkville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-J-B-PENNINGTON",
+          "name": "J.B. Pennington High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-LEXINGTON",
+          "name": "Lexington High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-PHIL-CAMPBELL",
+          "name": "Phil Campbell High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-SHEFFIELD",
+          "name": "Sheffield High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-TANNER",
+          "name": "Tanner High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        },
+        {
+          "id": "AL-WINSTON-COUNTY",
+          "name": "Winston County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 7
+        }
+      ]
+    },
+    {
+      "classification": "2A",
+      "region": 8,
+      "coordinatorSchool": "Fyffe High School",
+      "schools": [
+        {
+          "id": "AL-BRINDLEE-MOUNTAIN",
+          "name": "Brindlee Mountain High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-COLLINSVILLE",
+          "name": "Collinsville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-FYFFE",
+          "name": "Fyffe High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-IDER",
+          "name": "Ider High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-NORTH-SAND-MOUNTAIN",
+          "name": "North Sand Mountain High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-PISGAH",
+          "name": "Pisgah High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-SAND-ROCK",
+          "name": "Sand Rock High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        },
+        {
+          "id": "AL-SECTION",
+          "name": "Section High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "2A",
+          "region": 8
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 1,
+      "coordinatorSchool": "T.R. Miller High School",
+      "schools": [
+        {
+          "id": "AL-ESCAMBIA-COUNTY",
+          "name": "Escambia County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-EXCEL",
+          "name": "Excel High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-FLOMATON",
+          "name": "Flomaton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-JACKSON",
+          "name": "Jackson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-OPP",
+          "name": "Opp High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-T-R-MILLER",
+          "name": "T.R. Miller High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-WILCOX-CENTRAL",
+          "name": "Wilcox Central High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        },
+        {
+          "id": "AL-W-S-NEAL",
+          "name": "W.S. Neal High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 2,
+      "coordinatorSchool": "Pike County High School",
+      "schools": [
+        {
+          "id": "AL-BEULAH",
+          "name": "Beulah High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-BOOKER-T-WASHINGTON-HIGH-SCHOOL-TUSKEGEE",
+          "name": "Booker T. Washington High School, Tuskegee",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-BULLOCK-COUNTY",
+          "name": "Bullock County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-DALEVILLE",
+          "name": "Daleville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-GENEVA",
+          "name": "Geneva High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-PIKE-COUNTY",
+          "name": "Pike County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-SLOCOMB",
+          "name": "Slocomb High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        },
+        {
+          "id": "AL-WICKSBURG",
+          "name": "Wicksburg High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 3,
+      "coordinatorSchool": "Pleasant Grove High School",
+      "schools": [
+        {
+          "id": "AL-BIBB-COUNTY",
+          "name": "Bibb County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-CORDOVA",
+          "name": "Cordova High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-CORNER",
+          "name": "Corner High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-FULTONDALE",
+          "name": "Fultondale High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-HALE-COUNTY",
+          "name": "Hale County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-PLEASANT-GROVE",
+          "name": "Pleasant Grove High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-TARRANT",
+          "name": "Tarrant High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        },
+        {
+          "id": "AL-WEST-BLOCTON",
+          "name": "West Blocton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 4,
+      "coordinatorSchool": "Handley High School",
+      "schools": [
+        {
+          "id": "AL-ASHVILLE",
+          "name": "Ashville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-CHILDERSBURG",
+          "name": "Childersburg High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-CLEBURNE-COUNTY",
+          "name": "Cleburne County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-HANDLEY",
+          "name": "Handley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-MUNFORD",
+          "name": "Munford High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-TALLADEGA",
+          "name": "Talladega High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-WEAVER",
+          "name": "Weaver High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        },
+        {
+          "id": "AL-WHITE-PLAINS",
+          "name": "White Plains High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 5,
+      "coordinatorSchool": "Haleyville High School",
+      "schools": [
+        {
+          "id": "AL-CURRY",
+          "name": "Curry High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-DANVILLE",
+          "name": "Danville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-EAST-LAWRENCE",
+          "name": "East Lawrence High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-FAYETTE-COUNTY",
+          "name": "Fayette County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-HALEYVILLE",
+          "name": "Haleyville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-HATTON",
+          "name": "Hatton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-OAKMAN",
+          "name": "Oakman High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        },
+        {
+          "id": "AL-WINFIELD",
+          "name": "Winfield High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 5
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 6,
+      "coordinatorSchool": "Hokes Bluff High School",
+      "schools": [
+        {
+          "id": "AL-ETOWAH",
+          "name": "Etowah High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-GLENCOE",
+          "name": "Glencoe High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-HANCEVILLE",
+          "name": "Hanceville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-HOKES-BLUFF",
+          "name": "Hokes Bluff High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-HOLLY-POND",
+          "name": "Holly Pond High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-ONEONTA",
+          "name": "Oneonta High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-SUSAN-MOORE",
+          "name": "Susan Moore High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        },
+        {
+          "id": "AL-VINEMONT",
+          "name": "Vinemont High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 6
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 7,
+      "coordinatorSchool": "Wilson High School",
+      "schools": [
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-FLORENCE",
+          "name": "Central High School, Florence",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-CLEMENT",
+          "name": "Clement High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-COLBERT-HEIGHTS",
+          "name": "Colbert Heights High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-ELKMONT",
+          "name": "Elkmont High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-LAUDERDALE-COUNTY",
+          "name": "Lauderdale County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-ROGERS",
+          "name": "Rogers High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-WEST-LIMESTONE",
+          "name": "West Limestone High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        },
+        {
+          "id": "AL-WILSON",
+          "name": "Wilson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 7
+        }
+      ]
+    },
+    {
+      "classification": "3A",
+      "region": 8,
+      "coordinatorSchool": "Plainview High School",
+      "schools": [
+        {
+          "id": "AL-ASBURY",
+          "name": "Asbury High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-GERALDINE",
+          "name": "Geraldine High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-KATE-DUNCAN-SMITH-DAR",
+          "name": "Kate Duncan Smith DAR High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-MADISON-COUNTY",
+          "name": "Madison County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-NEW-HOPE",
+          "name": "New Hope High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-NORTH-JACKSON",
+          "name": "North Jackson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-PLAINVIEW",
+          "name": "Plainview High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        },
+        {
+          "id": "AL-SYLVANIA",
+          "name": "Sylvania High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "3A",
+          "region": 8
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 1,
+      "coordinatorSchool": "Citronelle High School",
+      "schools": [
+        {
+          "id": "AL-B-C-RAIN",
+          "name": "B.C. Rain High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-CITRONELLE",
+          "name": "Citronelle High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-LEFLORE-MAGNET",
+          "name": "LeFlore Magnet High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-ORANGE-BEACH",
+          "name": "Orange Beach High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-SATSUMA",
+          "name": "Satsuma High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-VIGOR",
+          "name": "Vigor High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        },
+        {
+          "id": "AL-WILLIAMSON",
+          "name": "Williamson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 2,
+      "coordinatorSchool": "Andalusia High School",
+      "schools": [
+        {
+          "id": "AL-ANDALUSIA",
+          "name": "Andalusia High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-ASHFORD",
+          "name": "Ashford High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-CARROLL",
+          "name": "Carroll High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-DALE-COUNTY",
+          "name": "Dale County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-EUFAULA",
+          "name": "Eufaula High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-HEADLAND",
+          "name": "Headland High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-NEW-BROCKTON",
+          "name": "New Brockton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        },
+        {
+          "id": "AL-STRAUGHN",
+          "name": "Straughn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 3,
+      "coordinatorSchool": "Shelby County High School",
+      "schools": [
+        {
+          "id": "AL-DEMOPOLIS",
+          "name": "Demopolis High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-HOLT",
+          "name": "Holt High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-JEMISON",
+          "name": "Jemison High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-MONTEVALLO",
+          "name": "Montevallo High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-NORTHSIDE",
+          "name": "Northside High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-SELMA",
+          "name": "Selma High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-SHELBY-COUNTY",
+          "name": "Shelby County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        },
+        {
+          "id": "AL-SIPSEY-VALLEY",
+          "name": "Sipsey Valley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 4,
+      "coordinatorSchool": "Beauregard High School",
+      "schools": [
+        {
+          "id": "AL-BEAUREGARD",
+          "name": "Beauregard High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-CHARLES-HENDERSON",
+          "name": "Charles Henderson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-ELMORE-COUNTY",
+          "name": "Elmore County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-GREENVILLE",
+          "name": "Greenville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-HOLTVILLE",
+          "name": "Holtville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-MARBURY",
+          "name": "Marbury High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-TALLASSEE",
+          "name": "Tallassee High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        },
+        {
+          "id": "AL-VALLEY",
+          "name": "Valley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 5,
+      "coordinatorSchool": "Shades Valley High School",
+      "schools": [
+        {
+          "id": "AL-CENTER-POINT",
+          "name": "Center Point High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-DORA",
+          "name": "Dora High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-FAIRFIELD-HIGH-PREPARATORY",
+          "name": "Fairfield High Preparatory School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-G-W-CARVER-BIRMINGHAM",
+          "name": "G.W. Carver-Birmingham High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-OAK-GROVE",
+          "name": "Oak Grove High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-SHADES-VALLEY",
+          "name": "Shades Valley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-WENONAH",
+          "name": "Wenonah High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        },
+        {
+          "id": "AL-WOODLAWN",
+          "name": "Woodlawn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 5
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 6,
+      "coordinatorSchool": "Central High School of Clay County",
+      "schools": [
+        {
+          "id": "AL-ALEXANDRIA",
+          "name": "Alexandria High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-ANNISTON",
+          "name": "Anniston High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-OF-CLAY-COUNTY",
+          "name": "Central High School of Clay County",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-JACKSONVILLE",
+          "name": "Jacksonville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-LEEDS",
+          "name": "Leeds High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-LINCOLN",
+          "name": "Lincoln High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-MOODY",
+          "name": "Moody High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        },
+        {
+          "id": "AL-SYLACAUGA",
+          "name": "Sylacauga High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 6
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 7,
+      "coordinatorSchool": "Hamilton High School",
+      "schools": [
+        {
+          "id": "AL-ARDMORE",
+          "name": "Ardmore High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-BROOKS",
+          "name": "Brooks High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-DESHLER",
+          "name": "Deshler High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-HAMILTON",
+          "name": "Hamilton High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-LAWRENCE-COUNTY",
+          "name": "Lawrence County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-PRICEVILLE",
+          "name": "Priceville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-WEST-MORGAN",
+          "name": "West Morgan High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        },
+        {
+          "id": "AL-WEST-POINT",
+          "name": "West Point High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 7
+        }
+      ]
+    },
+    {
+      "classification": "4A",
+      "region": 8,
+      "coordinatorSchool": "Cherokee County High School",
+      "schools": [
+        {
+          "id": "AL-A-P-BREWER",
+          "name": "A.P. Brewer High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-CHEROKEE-COUNTY",
+          "name": "Cherokee County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-CROSSVILLE",
+          "name": "Crossville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-FAIRVIEW",
+          "name": "Fairview High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-GOOD-HOPE",
+          "name": "Good Hope High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-GUNTERSVILLE",
+          "name": "Guntersville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-HAYDEN",
+          "name": "Hayden High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-SARDIS",
+          "name": "Sardis High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        },
+        {
+          "id": "AL-SCOTTSBORO",
+          "name": "Scottsboro High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "4A",
+          "region": 8
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 1,
+      "coordinatorSchool": "Mattie T. Blount High School",
+      "schools": [
+        {
+          "id": "AL-BALDWIN-COUNTY",
+          "name": "Baldwin County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-ELBERTA",
+          "name": "Elberta High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-GULF-SHORES",
+          "name": "Gulf Shores High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-MATTIE-T-BLOUNT",
+          "name": "Mattie T. Blount High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-MURPHY",
+          "name": "Murphy High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-SARALAND",
+          "name": "Saraland High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-SPANISH-FORT",
+          "name": "Spanish Fort High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        },
+        {
+          "id": "AL-THEODORE",
+          "name": "Theodore High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 2,
+      "coordinatorSchool": "Pike Road High School",
+      "schools": [
+        {
+          "id": "AL-BENJAMIN-RUSSELL",
+          "name": "Benjamin Russell High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-PARK-CROSSING",
+          "name": "Park Crossing High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-PERCY-JULIAN",
+          "name": "Percy Julian High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-PIKE-ROAD",
+          "name": "Pike Road High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-REHOBETH",
+          "name": "Rehobeth High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-RUSSELL-COUNTY",
+          "name": "Russell County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-STANHOPE-ELMORE",
+          "name": "Stanhope Elmore High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        },
+        {
+          "id": "AL-WETUMPKA",
+          "name": "Wetumpka High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 3,
+      "coordinatorSchool": "Hueytown High School",
+      "schools": [
+        {
+          "id": "AL-BESSEMER-CITY",
+          "name": "Bessemer City High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-BROOKWOOD",
+          "name": "Brookwood High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-TUSCALOOSA",
+          "name": "Central High School, Tuscaloosa",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-HILLCREST-HIGH-SCHOOL-TUSCALOOSA",
+          "name": "Hillcrest High School, Tuscaloosa",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-HUEYTOWN",
+          "name": "Hueytown High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-MCADORY",
+          "name": "McAdory High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-NORTHRIDGE",
+          "name": "Northridge High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        },
+        {
+          "id": "AL-PAUL-W-BRYANT",
+          "name": "Paul W. Bryant High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 4,
+      "coordinatorSchool": "Mountain Brook High School",
+      "schools": [
+        {
+          "id": "AL-CALERA",
+          "name": "Calera High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-CHELSEA",
+          "name": "Chelsea High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-CHILTON-COUNTY",
+          "name": "Chilton County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-HELENA",
+          "name": "Helena High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-HOMEWOOD",
+          "name": "Homewood High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-MOUNTAIN-BROOK",
+          "name": "Mountain Brook High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-PELHAM",
+          "name": "Pelham High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        },
+        {
+          "id": "AL-RAMSAY-IB",
+          "name": "Ramsay IB High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 5,
+      "coordinatorSchool": "Jasper High School",
+      "schools": [
+        {
+          "id": "AL-A-H-PARKER",
+          "name": "A.H. Parker High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-CULLMAN",
+          "name": "Cullman High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-GARDENDALE",
+          "name": "Gardendale High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-HUFFMAN-HIGH-SCHOOL-MAGNET",
+          "name": "Huffman High School Magnet",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-JASPER",
+          "name": "Jasper High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-MINOR",
+          "name": "Minor High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-MORTIMER-JORDAN",
+          "name": "Mortimer Jordan High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        },
+        {
+          "id": "AL-P-D-JACKSON-OLIN",
+          "name": "P.D. Jackson-Olin High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 5
+        }
+      ]
+    },
+    {
       "classification": "5A",
       "region": 6,
       "coordinatorSchool": "Clay-Chalkville High School",
@@ -67,7 +3256,7 @@
         {
           "id": "AL-PELL-CITY",
           "name": "Pell City High School",
-          "city": "Pell City",
+          "city": null,
           "mascot": null,
           "colors": null,
           "schoolType": "public",
@@ -85,7 +3274,7 @@
           "region": 6
         },
         {
-          "id": "AL-SOUTHSIDE-GADSDEN",
+          "id": "AL-SOUTHSIDE",
           "name": "Southside High School",
           "city": null,
           "mascot": null,
@@ -97,7 +3286,7 @@
         {
           "id": "AL-SPRINGVILLE",
           "name": "Springville High School",
-          "city": "Springville",
+          "city": null,
           "mascot": null,
           "colors": null,
           "schoolType": "public",
@@ -115,28 +3304,1040 @@
           "region": 6
         }
       ]
+    },
+    {
+      "classification": "5A",
+      "region": 7,
+      "coordinatorSchool": "Hartselle High School",
+      "schools": [
+        {
+          "id": "AL-ATHENS",
+          "name": "Athens High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-AUSTIN",
+          "name": "Austin High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-DECATUR",
+          "name": "Decatur High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-EAST-LIMESTONE",
+          "name": "East Limestone High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-FLORENCE",
+          "name": "Florence High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-HARTSELLE",
+          "name": "Hartselle High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-MUSCLE-SHOALS",
+          "name": "Muscle Shoals High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        },
+        {
+          "id": "AL-RUSSELLVILLE",
+          "name": "Russellville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 7
+        }
+      ]
+    },
+    {
+      "classification": "5A",
+      "region": 8,
+      "coordinatorSchool": "Fort Payne High School",
+      "schools": [
+        {
+          "id": "AL-ALBERTVILLE",
+          "name": "Albertville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-ARAB",
+          "name": "Arab High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-BOAZ",
+          "name": "Boaz High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-COLUMBIA",
+          "name": "Columbia High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-DOUGLAS",
+          "name": "Douglas High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-FORT-PAYNE",
+          "name": "Fort Payne High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-LEE",
+          "name": "Lee High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        },
+        {
+          "id": "AL-MAE-JEMISON",
+          "name": "Mae Jemison High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 8
+        }
+      ]
+    },
+    {
+      "classification": "6A",
+      "region": 1,
+      "coordinatorSchool": "Baker High School",
+      "schools": [
+        {
+          "id": "AL-ALMA-BRYANT",
+          "name": "Alma Bryant High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-BAKER",
+          "name": "Baker High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-DAPHNE",
+          "name": "Daphne High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-DAVIDSON",
+          "name": "Davidson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-FAIRHOPE",
+          "name": "Fairhope High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-FOLEY",
+          "name": "Foley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-MARY-G-MONTGOMERY",
+          "name": "Mary G. Montgomery High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        },
+        {
+          "id": "AL-ROBERTSDALE",
+          "name": "Robertsdale High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "6A",
+      "region": 2,
+      "coordinatorSchool": "Auburn High School",
+      "schools": [
+        {
+          "id": "AL-AUBURN",
+          "name": "Auburn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-CARVER-SENIOR-HIGH-SCHOOL-MONTGOMERY",
+          "name": "Carver Senior High School - Montgomery",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-CENTRAL-HIGH-SCHOOL-PHENIX-CITY",
+          "name": "Central High School, Phenix City",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-DOTHAN",
+          "name": "Dothan High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-ENTERPRISE",
+          "name": "Enterprise High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-JOHNSON-ABERNATHY-GRAETZ-JAG",
+          "name": "Johnson Abernathy Graetz (JAG) High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-OPELIKA",
+          "name": "Opelika High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        },
+        {
+          "id": "AL-SMITHS-STATION",
+          "name": "Smiths Station High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "6A",
+      "region": 3,
+      "coordinatorSchool": "Hewitt-Trussville High School",
+      "schools": [
+        {
+          "id": "AL-HEWITT-TRUSSVILLE",
+          "name": "Hewitt-Trussville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-HOOVER",
+          "name": "Hoover High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-OAK-MOUNTAIN",
+          "name": "Oak Mountain High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-PRATTVILLE",
+          "name": "Prattville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-SPAIN-PARK",
+          "name": "Spain Park High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-THOMPSON",
+          "name": "Thompson High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-TUSCALOOSA-COUNTY",
+          "name": "Tuscaloosa County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        },
+        {
+          "id": "AL-VESTAVIA-HILLS",
+          "name": "Vestavia Hills High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "6A",
+      "region": 4,
+      "coordinatorSchool": "Bob Jones High School",
+      "schools": [
+        {
+          "id": "AL-BOB-JONES",
+          "name": "Bob Jones High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-BUCKHORN",
+          "name": "Buckhorn High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-GADSDEN",
+          "name": "Gadsden High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-GRISSOM",
+          "name": "Grissom High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-HAZEL-GREEN",
+          "name": "Hazel Green High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-HUNTSVILLE",
+          "name": "Huntsville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-JAMES-CLEMENS",
+          "name": "James Clemens High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        },
+        {
+          "id": "AL-SPARKMAN",
+          "name": "Sparkman High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "6A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "Single-A",
+      "region": 1,
+      "coordinatorSchool": "Cottage Hill Christian Academy",
+      "schools": [
+        {
+          "id": "AL-BAYSHORE-CHRISTIAN",
+          "name": "Bayshore Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-BAYSIDE",
+          "name": "Bayside Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-COTTAGE-HILL-CHRISTIAN",
+          "name": "Cottage Hill Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-MOBILE-CHRISTIAN",
+          "name": "Mobile Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-NORTHSIDE-METHODIST",
+          "name": "Northside Methodist Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-PROVIDENCE-CHRISTIAN",
+          "name": "Providence Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-SNOOK-CHRISTIAN",
+          "name": "Snook Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        },
+        {
+          "id": "AL-ST-LUKE-S-EPISCOPAL",
+          "name": "St. Luke's Episcopal School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "Single-A",
+      "region": 2,
+      "coordinatorSchool": "Trinity Presbyterian School",
+      "schools": [
+        {
+          "id": "AL-ALABAMA-CHRISTIAN",
+          "name": "Alabama Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-FORT-DALE",
+          "name": "Fort Dale Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-PIKE-LIBERAL-ARTS",
+          "name": "Pike Liberal Arts School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-PRATTVILLE-CHRISTIAN",
+          "name": "Prattville Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-SAINT-JAMES",
+          "name": "Saint James School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-THE-MONTGOMERY",
+          "name": "The Montgomery Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        },
+        {
+          "id": "AL-TRINITY-PRESBYTERIAN",
+          "name": "Trinity Presbyterian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 2
+        }
+      ]
+    },
+    {
+      "classification": "Single-A",
+      "region": 3,
+      "coordinatorSchool": "The Donoho School",
+      "schools": [
+        {
+          "id": "AL-ELLWOOD-CHRISTIAN",
+          "name": "Ellwood Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-HOLY-SPIRIT-CATHOLIC",
+          "name": "Holy Spirit Catholic School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-HOPE-CHRISTIAN",
+          "name": "Hope Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-PICKENS",
+          "name": "Pickens Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-THE-DONOHO",
+          "name": "The Donoho School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-TUSCALOOSA",
+          "name": "Tuscaloosa Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        },
+        {
+          "id": "AL-VICTORY-CHRISTIAN",
+          "name": "Victory Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 3
+        }
+      ]
+    },
+    {
+      "classification": "Single-A",
+      "region": 4,
+      "coordinatorSchool": "Westbrook Christian School",
+      "schools": [
+        {
+          "id": "AL-COOSA-CHRISTIAN",
+          "name": "Coosa Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-DECATUR-HERITAGE-CHRISTIAN",
+          "name": "Decatur Heritage Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-LINDSAY-LANE-CHRISTIAN",
+          "name": "Lindsay Lane Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-MARS-HILL-BIBLE",
+          "name": "Mars Hill Bible School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-SHOALS-CHRISTIAN",
+          "name": "Shoals Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-WESTBROOK-CHRISTIAN",
+          "name": "Westbrook Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        },
+        {
+          "id": "AL-WHITESBURG-CHRISTIAN",
+          "name": "Whitesburg Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Single-A",
+          "region": 4
+        }
+      ]
+    },
+    {
+      "classification": "Double-A",
+      "region": 1,
+      "coordinatorSchool": "UMS-Wright Preparatory School",
+      "schools": [
+        {
+          "id": "AL-FAITH",
+          "name": "Faith Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-GLENWOOD",
+          "name": "Glenwood School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-HOUSTON",
+          "name": "Houston Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-MCGILL-TOOLEN-CATHOLIC",
+          "name": "McGill-Toolen Catholic High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-MONTGOMERY-CATHOLIC-PREPARATORY",
+          "name": "Montgomery Catholic Preparatory School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-ST-MICHAEL-CATHOLIC",
+          "name": "St. Michael Catholic High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-S-PAUL-S-EPISCOPAL",
+          "name": "S. Paul's Episcopal School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        },
+        {
+          "id": "AL-UMS-WRIGHT-PREPARATORY",
+          "name": "UMS-Wright Preparatory School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 1
+        }
+      ]
+    },
+    {
+      "classification": "Double-A",
+      "region": 2,
+      "coordinatorSchool": "Briarwood Christian School",
+      "schools": [
+        {
+          "id": "AL-AMERICAN-CHRISTIAN",
+          "name": "American Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-BRIARWOOD-CHRISTIAN",
+          "name": "Briarwood Christian School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-JOHN-CARROLL-CATHOLIC",
+          "name": "John Carroll Catholic High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-LEE-SCOTT",
+          "name": "Lee-Scott Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-MADISON",
+          "name": "Madison Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-RANDOLPH",
+          "name": "Randolph School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-ST-JOHN-PAUL-II-CATHOLIC",
+          "name": "St. John Paul II Catholic High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        },
+        {
+          "id": "AL-WESTMINSTER-CHRISTIAN",
+          "name": "Westminster Christian Academy",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "private",
+          "classification": "Double-A",
+          "region": 2
+        }
+      ]
     }
   ],
   "sources": [
     {
-      "title": "AHSAA 2026-2027 Football publication, Class 5A Region 6",
+      "title": "AHSAA 2026-2027 Football publication, Region Alignment (pages 120-126)",
       "url": "https://update.ahsaa.com/Portals/0/Publications/2026-2027/J010976%20Football.pdf",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-13"
     },
     {
       "title": "AHSAA 2026-2028 classification announcement",
       "url": "https://www.ahsaa.com/Media/AHSAANOW/News-Articles/ahsaa-central-board-approves-reclassification-system-for-2026-27-and-2027-28-school-years",
       "accessed": "2026-12-12"
-    },
-    {
-      "title": "AHSAA expanded Class 6A football playoff announcement",
-      "url": "https://www.ahsaa.com/Media/AHSAANOW/News-Articles",
-      "accessed": "2026-12-12"
     }
   ],
   "dataNotes": [
-    "Only Class 5A Region 6 is loaded in this first slice; remaining Alabama alignments must be imported from the official 2026-2027 football publication.",
-    "Mascots and school colors are null until verified from reliable school sources.",
-    "This dataset is an initial verified seed, not a complete Alabama school directory."
+    "Every school, region and coordinator in this file comes from the 2026-2027 AHSAA football publication region alignment.",
+    "The publication prints 'Alba Bryant' and 'S. Paul's'; the AHSAA coaches list gives the real names Alma Bryant and St. Paul's, which are used here.",
+    "'Ellwood Christain' is corrected to 'Ellwood Christian'.",
+    "Class 1A through 5A have eight regions; 6A has four. Private classes have four regions (Single-A) and two regions (Double-A).",
+    "Mascots, school colors and enrollment are null until verified from a school source. Do not guess them.",
+    "The game build holds 32 teams, so only Class 6A (32 schools) can sit in the game's league table at one time."
   ]
 }

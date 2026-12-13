@@ -16,6 +16,20 @@ Open `http://localhost:3000/`. Do not open `index.html` from the file system, be
 
 The page works from a subfolder too, so a GitHub Pages project site (`/<repo>/`) loads the game from the same files.
 
+## The game league
+`rb/html5game/Teams.txt` holds 32 teams, so the game league is Class 6A, which has exactly 32 schools. The builder maps the four 6A regions onto two conferences with four divisions of four:
+```sh
+node high-school/scripts/build-game-teams.mjs --apply
+```
+That command rewrites `Teams.txt`, `uniforms_default.txt` and `uniforms_custom_1.txt` to `uniforms_custom_5.txt`. Each save slot reads its own custom set.
+
+What the league uses now:
+- Game names are cut to 15 characters, because longer names run into the win column of the standings.
+- Colours come from a fixed eight-colour palette, because the AHSAA publication has no school colours. They are placeholders.
+- Ratings are 7 for offense and defense, and every record starts 0-0.
+- The schedule is the existing 32-team schedule in `Schedule17.txt`.
+- The conference labels (`AFC EAST`, `NFC SOUTH`) and the division names come from the compiled game, so they keep their old text.
+
 ## Design goals
 - Keep the existing Retro Bowl HTML5 game and compiled GameMaker runtime intact.
 - Store high-school rules and school data outside the compiled runtime.
