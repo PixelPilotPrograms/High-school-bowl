@@ -22,12 +22,10 @@ The page works from a subfolder too, so a GitHub Pages project site (`/<repo>/`)
 - Support state-specific governing bodies, classification systems, regions, and season formats.
 - Keep school identity separate from competitive alignment.
 - Model freshman-to-senior progression, graduation, and college recruiting.
-- Build schedules, standings, tiebreakers, playoffs, brackets, and championships as separate systems.
+- Build schedules, standings, tiebreakers, playoff qualification, brackets, and championships as separate systems.
 
 ## Current status
 The first data slice is Alabama's 2026-2028 AHSAA football alignment. It contains the verified Class 5A, Region 6 schools from the 2026-2027 AHSAA football publication. Other Alabama regions and all other states are intentionally not fabricated.
-
-The 50-state index is a directory, not a claim that all state rules have been researched.
 
 The 50-state index is a directory, not a claim that all state rules have already been researched.
 
@@ -39,7 +37,6 @@ The 50-state index is a directory, not a claim that all state rules have already
 - `high-school/scripts/validate-data.mjs` — checks every state file and the state index.
 - `high-school/scripts/build-game-teams.mjs` — converts school data into the game's `Teams.txt` column order.
 - `high-school/scripts/check-game-data.mjs` — checks `rb/html5game` data and the export against the game's format.
-- `high-school/scripts/run` — runs all checks in order.
 - `high-school/scripts/test.mjs` — runs all checks in order.
 
 ## Run the checks
@@ -50,7 +47,6 @@ node high-school/scripts/test.mjs
 This runs the data check, the game export, and the game data check. It exits with a non-zero code if any check fails.
 
 Run one step alone if you need it:
-node high-school/scripts/validate-data.mjs
 ```sh
 node high-school/scripts/validate-data.mjs
 node high-school/scripts/build-game-teams.mjs
@@ -67,4 +63,4 @@ The export writes `high-school/build/teams.tsv` and `high-school/build/teams.jso
 6. Only change compiled GameMaker output when a behavior cannot safely be implemented through the adapter.
 
 ## Data accuracy
-Every real alignment must carry a source URL and season range. Every real alignment must carry a source URL and season range. Do not infer mascots, colors, enrollment, classifications, or regions from school names. Unknown fields should remain `null` until verified. State association rules change, so alignments must be versioned by season.
+Every real alignment must carry a source URL and season range. Do not infer mascots, colors, enrollment, classifications, or regions from school names. Unknown fields should remain `null` until verified. State association rules change, so alignments must be versioned by season.
