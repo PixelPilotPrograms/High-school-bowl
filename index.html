@@ -1,19 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Retro Bowl</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Retro Bowl in the browser." />
+    <link rel="icon" type="image/png" href="rb/html5game/splash.png" />
+    <title>High School Bowl</title>
     <style>
+      html,
       body {
-        background: black;
         margin: 0;
         padding: 0;
+        height: 100%;
+        background: #000;
         overflow: hidden;
+      }
+      iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      .fallback {
+        color: #ccc;
+        font: 16px/1.5 system-ui, sans-serif;
+        padding: 2rem;
       }
     </style>
   </head>
   <body>
-    <iframe src="/rb/index.html" style="position: fixed; inset: 0px; outline: none; border: none; height: 100%; width: 100%; overflow: hidden;"></iframe>
+    <iframe
+      src="rb/index.html"
+      title="Retro Bowl"
+      allow="autoplay; fullscreen; gamepad"
+      allowfullscreen
+    ></iframe>
+    <noscript>
+      <p class="fallback">This game needs JavaScript turned on to run.</p>
+    </noscript>
   </body>
 </html>
