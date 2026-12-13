@@ -24,13 +24,26 @@ The 50-state index is a directory, not a claim that all state rules have already
 - `high-school/data/states.json` — 50-state directory and implementation status.
 - `high-school/data/alabama-2026-2028.json` — Alabama season rules and an initial verified region.
 - `high-school/schemas/school.schema.json` — reusable school record schema.
-- `high-school/scripts/validate-data.mjs` — dependency-free data validation.
+- `high-school/scripts/lib/data.mjs` — shared loaders and schema checks.
+- `high-school/scripts/validate-data.mjs` — checks every state file and the state index.
+- `high-school/scripts/build-game-teams.mjs` — converts school data into the game's `Teams.txt` column order.
+- `high-school/scripts/check-game-data.mjs` — checks `rb/html5game` data and the export against the game's format.
+- `high-school/scripts/test.mjs` — runs all checks in order.
 
-## Run the validator
+## Run the checks
 From the repository root:
 ```sh
-node high-school/scripts/validate-data.mjs
+node high-school/scripts/test.mjs
 ```
+This runs the data check, the game export, and the game data check. It exits with a non-zero code if any check fails.
+
+Run one step alone if you need it:
+```sh
+node high-school/scripts/validate-data.mjs
+node high-school/scripts/build-game-teams.mjs
+node high-school/scripts/check-game-data.mjs
+```
+The export writes `high-school/build/teams.tsv` and `high-school/build/teams.json`. That folder is not committed. The game still reads `rb/html5game/Teams.txt`, so the export is a review file until a school record has every field the game needs.
 
 ## Integration plan
 1. Complete and validate state association data.
