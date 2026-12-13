@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "description": "50-state directory for the high-school football data project. 'planned' means the state has not yet been researched and loaded.",
+  "states": [
+    {
+      "abbreviation": "AL",
+      "name": "Alabama",
+      "status": "loaded"
+    },
+    {
+      "abbreviation": "AK",
+      "name": "Alaska",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "AZ",
+      "name": "Arizona",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "AR",
+      "name": "Arkansas",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "CA",
+      "name": "California",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "CO",
+      "name": "Colorado",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "CT",
+      "name": "Connecticut",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "DE",
+      "name": "Delaware",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "FL",
+      "name": "Florida",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "GA",
+      "name": "Georgia",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "HI",
+      "name": "Hawaii",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "ID",
+      "name": "Idaho",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "IL",
+      "name": "Illinois",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "IN",
+      "name": "Indiana",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "IA",
+      "name": "Iowa",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "KS",
+      "name": "Kansas",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "KY",
+      "name": "Kentucky",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "LA",
+      "name": "Louisiana",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "ME",
+      "name": "Maine",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MD",
+      "name": "Maryland",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MA",
+      "name": "Massachusetts",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MI",
+      "name": "Michigan",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MN",
+      "name": "Minnesota",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MS",
+      "name": "Mississippi",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MO",
+      "name": "Missouri",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "MT",
+      "name": "Montana",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NE",
+      "name": "Nebraska",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NV",
+      "name": "Nevada",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NH",
+      "name": "New Hampshire",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NJ",
+      "name": "New Jersey",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NM",
+      "name": "New Mexico",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NY",
+      "name": "New York",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "NC",
+      "name": "North Carolina",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "ND",
+      "name": "North Dakota",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "OH",
+      "name": "Ohio",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "OK",
+      "name": "Oklahoma",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "OR",
+      "name": "Oregon",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "PA",
+      "name": "Pennsylvania",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "RI",
+      "name": "Rhode Island",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "SC",
+      "name": "South Carolina",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "SD",
+      "name": "South Dakota",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "TN",
+      "name": "Tennessee",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "TX",
+      "name": "Texas",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "UT",
+      "name": "Utah",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "VT",
+      "name": "Vermont",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "VA",
+      "name": "Virginia",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "WA",
+      "name": "Washington",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "WV",
+      "name": "West Virginia",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "WI",
+      "name": "Wisconsin",
+      "status": "planned"
+    },
+    {
+      "abbreviation": "WY",
+      "name": "Wyoming",
+      "status": "planned"
+    }
+  ]
+}

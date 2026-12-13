@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "state": "AL",
+  "stateName": "Alabama",
+  "governingBody": "Alabama High School Athletic Association (AHSAA)",
+  "sport": "football",
+  "alignmentSeasons": [
+    "2026-2027",
+    "2027-2028"
+  ],
+  "classificationSystem": {
+    "public": [
+      "1A",
+      "2A",
+      "3A",
+      "4A",
+      "5A",
+      "6A"
+    ],
+    "private": [
+      "Single-A",
+      "Double-A"
+    ],
+    "note": "Public and private schools compete in separate championship divisions under this alignment. They may still schedule one another during the regular season."
+  },
+  "playoffFormat": {
+    "public": {
+      "6A": {
+        "qualifiers": 24,
+        "notes": "Expanded to 24 state qualifiers beginning with the 2026-2027 season."
+      },
+      "1A-5A": {
+        "qualifiers": 32,
+        "notes": "32 state qualifiers per classification."
+      }
+    },
+    "private": {
+      "status": "verify-from-current-AHSAA-football-publication"
+    }
+  },
+  "regions": [
+    {
+      "classification": "5A",
+      "region": 6,
+      "coordinatorSchool": "Clay-Chalkville High School",
+      "schools": [
+        {
+          "id": "AL-CLAY-CHALKVILLE",
+          "name": "Clay-Chalkville High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-OXFORD",
+          "name": "Oxford High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-PELL-CITY",
+          "name": "Pell City High School",
+          "city": "Pell City",
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-PINSON-VALLEY",
+          "name": "Pinson Valley High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-SOUTHSIDE-GADSDEN",
+          "name": "Southside High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-SPRINGVILLE",
+          "name": "Springville High School",
+          "city": "Springville",
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        },
+        {
+          "id": "AL-ST-CLAIR-COUNTY",
+          "name": "St. Clair County High School",
+          "city": null,
+          "mascot": null,
+          "colors": null,
+          "schoolType": "public",
+          "classification": "5A",
+          "region": 6
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "AHSAA 2026-2027 Football publication, Class 5A Region 6",
+      "url": "https://update.ahsaa.com/Portals/0/Publications/2026-2027/J010976%20Football.pdf",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "AHSAA 2026-2028 classification announcement",
+      "url": "https://www.ahsaa.com/Media/AHSAANOW/News-Articles/ahsaa-central-board-approves-reclassification-system-for-2026-27-and-2027-28-school-years",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "AHSAA expanded Class 6A football playoff announcement",
+      "url": "https://www.ahsaa.com/Media/AHSAANOW/News-Articles",
+      "accessed": "2026-12-12"
+    }
+  ],
+  "dataNotes": [
+    "Only Class 5A Region 6 is loaded in this first slice; remaining Alabama alignments must be imported from the official 2026-2027 football publication.",
+    "Mascots and school colors are null until verified from reliable school sources.",
+    "This dataset is an initial verified seed, not a complete Alabama school directory."
+  ]
+}
