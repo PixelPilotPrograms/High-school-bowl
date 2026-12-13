@@ -233,10 +233,10 @@ button.ghost {
 }
 
 .icon-btn {
-  width: 46px;
+  width: 48px;
   min-height: 40px;
-  padding: 8px 0;
-  font-size: 13px;
+  padding: 8px 2px;
+  font-size: 9px;
 }
 
 .school-btn {
@@ -344,8 +344,7 @@ body.portrait .hub-actions {
   display: none;
 }
 
-body.portrait .hub-actions button,
-body.portrait .icon-btn {
+body.portrait .hub-actions button {
   font-size: 8px;
 }
 
