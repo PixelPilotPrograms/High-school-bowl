@@ -19,6 +19,7 @@ The page also works from a subfolder, so a GitHub Pages project site (`/<repo>/`
 
 ## The career game
 - `index.html`, `styles.css`, `app.js` — the game. Plain JavaScript, no build step and no dependencies.
+- The home menu has three tabs: Home, Play and Extras. It holds Dynasty (the career), Quick Play (one exhibition game), Saves & Backups (export or import a career file), How to Play and Credits.
 - `assets/fonts/press-start-2p.woff2` — the pixel font, with `OFL.txt`.
 - **New Career** — first name, last name, position, star rating and difficulty.
 - **Starting High School** — state, then classification (1A to 6A, the private classes, or all conferences), then region, then school. Schools come from the loaded state data.

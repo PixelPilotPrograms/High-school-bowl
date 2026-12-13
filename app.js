@@ -21,13 +21,17 @@ const app = document.getElementById("app");
 const data = { states: [], byState: {}, colleges: [] };
 
 const ui = {
-  screen: "career",
+  screen: "home",
+  tab: "home",
+  mode: "dynasty",
   stateCode: "AL",
   classification: null,
   region: null,
   statePage: 0,
   selectedOffer: null,
   week: null,
+  quickGame: null,
+  lastQuick: null,
   message: "",
 };
 
@@ -179,7 +183,7 @@ function opponentStrength(difficulty) {
 }
 
 function startWeek() {
-  const game = career.schedule[career.week - 1];
+  const game = ui.mode === "quick" ? ui.quickGame : career.schedule[career.week - 1];
   if (!game) return;
   const oppTarget = opponentStrength(career.difficulty);
   ui.week = {
@@ -207,21 +211,26 @@ function resolvePlay(kind) {
   let note = "";
 
   const receiver = career.position === "WR";
+  const trackStats = ui.mode !== "quick";
   if (kind === "run") {
     yards = Math.max(-2, Math.round(2 + roll * 9 * (0.7 + rating * 0.6)));
-    if (career.position === "RB") career.stats.rush += Math.max(0, yards);
+    if (trackStats && career.position === "RB") career.stats.rush += Math.max(0, yards);
     note = yards >= 0 ? `${career.lastName.toUpperCase()} RUNS FOR ${yards}` : `${career.lastName.toUpperCase()} STOPPED FOR A LOSS`;
   } else if (kind === "short") {
     yards = Math.max(0, Math.round(3 + roll * 10 * (0.8 + rating * 0.7)));
-    if (receiver) career.stats.rec += yards;
-    else career.stats.pass += yards;
+    if (trackStats) {
+      if (receiver) career.stats.rec += yards;
+      else career.stats.pass += yards;
+    }
     note = `COMPLETE FOR ${yards}`;
   } else {
     const complete = roll + rating * 0.35 > 0.55;
     yards = complete ? Math.round(18 + roll * 26) : 0;
     if (complete) {
-      if (receiver) career.stats.rec += yards;
-      else career.stats.pass += yards;
+      if (trackStats) {
+        if (receiver) career.stats.rec += yards;
+        else career.stats.pass += yards;
+      }
       note = `DEEP BALL: ${yards} YARDS`;
     } else {
       note = "INCOMPLETE";
@@ -234,7 +243,7 @@ function resolvePlay(kind) {
 
   if (week.ballOn >= 100) {
     week.ourScore += 7;
-    career.stats.td += 1;
+    if (trackStats) career.stats.td += 1;
     week.ballOn = 25;
     week.toGo = 10;
     week.down = 1;
@@ -264,6 +273,21 @@ function resolvePlay(kind) {
 function finishWeek() {
   const week = ui.week;
   if (!week) return;
+
+  if (ui.mode === "quick") {
+    ui.lastQuick = {
+      school: ui.quickGame.school,
+      opponent: ui.quickGame.opponent,
+      us: week.ourScore,
+      them: week.oppTarget,
+    };
+    ui.quickGame.score = week.ourScore;
+    ui.quickGame.oppScore = week.oppTarget;
+    ui.week = null;
+    ui.screen = "quick-result";
+    render();
+    return;
+  }
 
   const margin = week.ourScore - week.oppTarget;
   if (margin > 0) career.wins += 1;
@@ -361,12 +385,29 @@ function commit(offer) {
 /* ---------- render ---------- */
 
 function render() {
-  if (!career.school && ui.screen !== "career" && !["state", "class", "region", "school"].includes(ui.screen)) {
-    ui.screen = "career";
-  }
-  app.dataset.theme = ui.screen === "hub" || ui.screen === "week" || ui.screen === "recap" ? "recruit" : "navy";
+  const openScreens = [
+    "home",
+    "career",
+    "state",
+    "class",
+    "region",
+    "school",
+    "saves",
+    "credits",
+    "howto",
+  ];
+  if (!career.school && !openScreens.includes(ui.screen)) ui.screen = "home";
+  app.dataset.theme =
+    ui.screen === "hub" || ui.screen === "week" || ui.screen === "recap" || ui.screen === "quick-result"
+      ? "recruit"
+      : "navy";
 
   const screens = {
+    home: renderHome,
+    saves: renderSaves,
+    credits: renderCredits,
+    howto: renderHowTo,
+    "quick-result": renderQuickResult,
     career: renderCareer,
     state: renderState,
     class: renderClass,
@@ -379,6 +420,162 @@ function render() {
 
   app.innerHTML = (screens[ui.screen] ?? renderCareer)();
   bind();
+}
+
+function renderMenuCard(title, sub, action, value, style = "") {
+  return `<button class="card ${style}" data-action="${action}"${value ? ` data-value="${value}"` : ""}>
+    <span class="card-title">${title}</span>
+    <span class="card-sub">${sub}</span>
+  </button>`;
+}
+
+function renderHome() {
+  const hasCareer = Boolean(career.school);
+  const record = `${career.wins}-${career.losses}${career.ties ? `-${career.ties}` : ""}`;
+
+  const dynasty = renderMenuCard(
+    hasCareer ? "Continue" : "Dynasty",
+    hasCareer
+      ? `${escapeHtml(career.school.name.replace(/\s+High School$/i, ""))} · ${record} · WK ${Math.min(career.week, SIGN_AFTER)}`
+      : "Build a program · play your senior season",
+    "go-dynasty",
+    null,
+    "primary",
+  );
+  const quick = renderMenuCard("Quick Play", "Exhibition · any two schools, one game", "go-quick");
+  const saves = renderMenuCard("Saves &amp; Backups", "Export or load your career", "screen", "saves");
+  const credits = renderMenuCard("Credits", "The people and data behind this game", "screen", "credits");
+  const howto = renderMenuCard("How to Play", "Controls and tips", "screen", "howto");
+
+  const panels = {
+    home: dynasty + quick + saves + credits,
+    play: dynasty + quick + howto,
+    extras: saves + howto + credits,
+  };
+
+  const tab = (id, label) =>
+    `<button data-action="tab" data-value="${id}" class="${ui.tab === id ? "active" : ""}">${label}</button>`;
+
+  return `
+    <h1>High School Bowl</h1>
+    <p class="eyebrow">Senior season · college offers</p>
+
+    <div class="tabs">
+      ${tab("home", "Home")}
+      ${tab("play", "Play")}
+      ${tab("extras", "Extras")}
+    </div>
+
+    <div class="menu-grid">${panels[ui.tab] ?? panels.home}</div>
+
+    <p class="foot">Public build · a fan game · not affiliated with New Star Games</p>
+  `;
+}
+
+function renderSaves() {
+  const hasCareer = Boolean(career.school);
+  return `
+    <h2>Saves &amp; Backups</h2>
+    <p class="eyebrow">One career in this browser</p>
+
+    <section class="panel">
+      <div class="panel-title"><span>Current career</span></div>
+      ${
+        hasCareer
+          ? `<ul class="list-clean">
+              <li>${escapeHtml(career.firstName)} ${escapeHtml(career.lastName)} · ${career.position}</li>
+              <li>${escapeHtml(career.school.name)} · ${escapeHtml(career.school.classification)} region ${career.school.region}</li>
+              <li>Record ${career.wins}-${career.losses}${career.ties ? `-${career.ties}` : ""} · week ${Math.min(career.week, SIGN_AFTER)} of ${SIGN_AFTER}</li>
+              <li>Stock ${stars(career.stock)} ${career.stock.toFixed(1)} · ${career.offers.length} offer(s)</li>
+            </ul>`
+          : `<p class="empty" style="padding:24px 8px">No career yet. Start one from the menu.</p>`
+      }
+    </section>
+
+    <div class="grid cols-3" style="margin-top:14px">
+      <button data-action="export-save" ${hasCareer ? "" : "disabled"}>Export</button>
+      <button data-action="import-save">Import</button>
+      <button data-action="reset-career" ${hasCareer ? "" : "disabled"}>Delete</button>
+    </div>
+    <input id="import-file" type="file" accept="application/json,.json" hidden />
+
+    <div class="row">
+      <button class="icon-btn" data-action="screen" data-value="home">&lt;</button>
+      <span class="badge">Export writes a small JSON file</span>
+    </div>
+  `;
+}
+
+function renderCredits() {
+  return `
+    <h2>Credits</h2>
+    <p class="eyebrow">High School Bowl</p>
+
+    <section class="panel">
+      <div class="panel-title"><span>This game</span></div>
+      <ul class="list-clean">
+        <li>Code, design and text: this repository</li>
+        <li>School data: AHSAA 2026-2028 football publication</li>
+        <li>Pixel font: Press Start 2P, SIL Open Font License</li>
+        <li>College names: the Retro Bowl build in <span class="gold">rb/</span></li>
+        <li class="muted">Fan game. Not affiliated with New Star Games.</li>
+      </ul>
+    </section>
+
+    <div class="row">
+      <button class="icon-btn" data-action="screen" data-value="home">&lt;</button>
+      <span class="badge">Public build</span>
+    </div>
+  `;
+}
+
+function renderHowTo() {
+  return `
+    <h2>How to Play</h2>
+    <p class="eyebrow">Seniors season</p>
+
+    <section class="panel">
+      <div class="panel-title"><span>Steps</span></div>
+      <ul class="list-clean">
+        <li>1. Pick a state, class, region and school</li>
+        <li>2. Play ten weeks, eight plays a week</li>
+        <li>3. Run keeps the clock. Short pass is safe. Deep pass is a big gain or nothing</li>
+        <li>4. Wins and yards raise your stock (1 to 5 stars)</li>
+        <li>5. Offers come at 3 stars. Visit a school to raise its interest</li>
+        <li>6. Sign after week 10</li>
+      </ul>
+    </section>
+
+    <div class="row">
+      <button class="icon-btn" data-action="screen" data-value="home">&lt;</button>
+      <span class="badge">Eight plays a week</span>
+    </div>
+  `;
+}
+
+function renderQuickResult() {
+  const last = ui.lastQuick;
+  if (!last) return renderHome();
+  const won = last.us > last.them;
+  const tied = last.us === last.them;
+  return `
+    <h1>Final</h1>
+    <p class="eyebrow">Exhibition</p>
+
+    <section class="panel result-panel">
+      <div class="panel-title"><span>Score</span></div>
+      <ul class="list-clean">
+        <li>${escapeHtml(last.school.name.replace(/\s+High School$/i, ""))} — ${last.us}</li>
+        <li>${escapeHtml(last.opponent.name.replace(/\s+High School$/i, ""))} — ${last.them}</li>
+        <li class="${won ? "green" : tied ? "gold" : "red"}">${won ? "Win" : tied ? "Tie" : "Loss"}</li>
+      </ul>
+    </section>
+
+    <div class="grid cols-2" style="margin-top:14px">
+      <button class="primary" data-action="quick-again">Play Again</button>
+      <button data-action="screen" data-value="home">Menu</button>
+    </div>
+  `;
 }
 
 function renderCareer() {
@@ -625,7 +822,7 @@ function renderHub() {
 
     <div class="hub-actions">
       <button class="icon-btn" data-action="reset-career" title="New career">NEW</button>
-      <button class="icon-btn" data-action="back-to-setup" title="Back">&lt;</button>
+      <button class="icon-btn" data-action="screen" data-value="home" title="Menu">MENU</button>
       <button data-action="visit" ${career.visitsLeft > 0 && selected ? "" : "disabled"}>Visit</button>
       <button data-action="commit" ${canCommit ? "" : "disabled"}>Commit</button>
       <button data-action="sim" ${career.finished ? "disabled" : ""}>Sim</button>
@@ -675,6 +872,11 @@ function renderWeek() {
       <button data-action="play-run">Run</button>
       <button data-action="play-short">Short Pass</button>
       <button data-action="play-deep">Deep Pass</button>
+    </div>
+
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" data-action="quit-game">Quit</button>
+      <span class="badge">${ui.mode === "quick" ? "Exhibition" : "Week " + game.week}</span>
     </div>
 
     <p class="foot">Your stock: ${stars(career.stock)} ${career.stock.toFixed(1)} · stats: ${career.stats.pass} pass yds, ${career.stats.rush} rush yds, ${career.stats.td} TD</p>
@@ -739,6 +941,37 @@ function bind() {
       saveCareer();
     });
   });
+
+  app.querySelector("#import-file")?.addEventListener("change", (event) => {
+    const file = event.target.files?.[0];
+    if (file) importSave(file);
+  });
+}
+
+function exportSave() {
+  const blob = new Blob([JSON.stringify(career, null, 2)], { type: "application/json" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `high-school-bowl-${(career.lastName || "career").toLowerCase()}.json`;
+  link.click();
+  window.setTimeout(() => URL.revokeObjectURL(link.href), 3000);
+  ui.message = "Save exported.";
+  render();
+}
+
+async function importSave(file) {
+  try {
+    const incoming = JSON.parse(await file.text());
+    if (!incoming || typeof incoming !== "object" || !incoming.school) throw new Error("bad file");
+    career = { ...blankCareer(), ...incoming };
+    saveCareer();
+    ui.message = "Save imported.";
+    ui.screen = career.school ? "hub" : "home";
+  } catch {
+    ui.message = "That file is not a save.";
+    ui.screen = "saves";
+  }
+  render();
 }
 
 function handle(action, value) {
@@ -809,6 +1042,13 @@ function handle(action, value) {
     case "pick-school": {
       const school = schoolsFor(ui.classification, ui.region).find((entry) => entry.id === value);
       if (!school) break;
+      if (ui.mode === "quick") {
+        const pool = schoolsFor(ui.classification, ui.region).filter((entry) => entry.id !== school.id);
+        const opponent = pool[Math.floor(Math.random() * Math.max(pool.length, 1))] ?? school;
+        ui.quickGame = { week: 1, opponent, home: true, school, score: null, oppScore: null };
+        startWeek();
+        break;
+      }
       career.school = school;
       career.schedule = makeSchedule(school);
       career.week = 1;
@@ -863,6 +1103,34 @@ function handle(action, value) {
     case "back-to-setup":
       ui.screen = "career";
       render();
+      break;
+    case "tab":
+      ui.tab = value;
+      render();
+      break;
+    case "go-dynasty":
+      ui.mode = "dynasty";
+      ui.screen = career.school ? "hub" : "career";
+      render();
+      break;
+    case "go-quick":
+      ui.mode = "quick";
+      ui.screen = "state";
+      render();
+      break;
+    case "quick-again":
+      startWeek();
+      break;
+    case "quit-game":
+      ui.week = null;
+      ui.screen = ui.mode === "quick" ? "home" : "hub";
+      render();
+      break;
+    case "export-save":
+      exportSave();
+      break;
+    case "import-save":
+      app.querySelector("#import-file")?.click();
       break;
     case "reset-career":
       if (!confirm("Start a new career? This deletes the current one.")) break;
@@ -923,7 +1191,6 @@ fitStage();
 
 loadData()
   .then(() => {
-    if (career.school && ui.screen === "career") ui.screen = "hub";
     render();
   })
   .catch((error) => {
