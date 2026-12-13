@@ -443,13 +443,14 @@ function renderHome() {
     "primary",
   );
   const quick = renderMenuCard("Quick Play", "Exhibition · any two schools, one game", "go-quick");
+  const retro = renderMenuCard("Retro Bowl", "The full game · run, pass and play defense", "open-retro");
   const saves = renderMenuCard("Saves &amp; Backups", "Export or load your career", "screen", "saves");
   const credits = renderMenuCard("Credits", "The people and data behind this game", "screen", "credits");
   const howto = renderMenuCard("How to Play", "Controls and tips", "screen", "howto");
 
   const panels = {
-    home: dynasty + quick + saves + credits,
-    play: dynasty + quick + howto,
+    home: dynasty + retro + quick + saves,
+    play: dynasty + retro + quick + howto,
     extras: saves + howto + credits,
   };
 
@@ -468,7 +469,7 @@ function renderHome() {
 
     <div class="menu-grid">${panels[ui.tab] ?? panels.home}</div>
 
-    <p class="foot">Public build · a fan game · not affiliated with New Star Games</p>
+    <p class="foot">Retro Bowl opens in the same tab · use the Menu button to come back</p>
   `;
 }
 
@@ -1120,6 +1121,9 @@ function handle(action, value) {
       break;
     case "quick-again":
       startWeek();
+      break;
+    case "open-retro":
+      window.location.assign("rb/");
       break;
     case "quit-game":
       ui.week = null;
